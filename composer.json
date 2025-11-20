@@ -1,0 +1,26 @@
+{
+  "name": "nagdy/ai-post-summary",
+  "description": "description",
+  "minimum-stability": "stable",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "nagdy",
+      "email": "email@example.com"
+    }
+  ],
+  "require": {
+    "wordpress/php-ai-client": "^0.2.0",
+    "guzzlehttp/guzzle": "^7.8"
+  },
+  "autoload": {
+    "classmap": [
+      "includes/"
+    ]
+  },
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  }
+}
